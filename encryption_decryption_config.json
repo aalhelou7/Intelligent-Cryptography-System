@@ -1,0 +1,14 @@
+{
+    "algorithms": [
+        {
+            "name": "RailFence",
+            "key": 9
+        },
+        {
+            "name": "Shift",
+            "key": 3
+        }
+
+		
+    ]
+}
